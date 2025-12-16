@@ -1,0 +1,195 @@
+{
+  "pages": [
+    {
+      "id": "energy_page",
+      "title": "Energy Investment",
+      "mainChoices": [
+        {
+          "id": "Forrest",
+          "label": "Forrest",
+          "descriptiveText": "The forrest has a lot of resources and works especially well for blank",
+          "subChoices": [
+            {
+              "id": "forrest_A",
+              "label": "Vindkraft",
+              "cost": -30,
+              "socialSat": -26,
+              "econStab": -10,
+              "workAcc": 10,
+              "polTrust": 27, 
+              "environmentalImpact": 30,
+              
+              "description": "Satsa på vindkraft\n\nKort konsekvens: Hög miljönytta, men vissa invånare protesterar mot vindkraftverkens placering.\n\nBudget: –\nMiljö: +\nInvånare: ±\n\nSociala medier-inlägg:\n\"Bra med ren energi! Men måste vindkraften stå så nära våra bostäder?\"",
+              "next_Effect_id": "F1.1"
+            },
+            {
+              "id": "forrest_B",
+              "label": "Energieffektivisera hushåll och företag",
+              "cost": 0,
+              
+              "socialSat": 5,
+              "econStab": -15,
+              "workAcc": 20,
+              "polTrust": -10, 
+              "environmentalImpact": 20,
+              "description": "Energieffektivisera hushåll och företag\n\nBudget: ±\nMiljö: +\nInvånare: +\n\nSociala medier-inlägg:\n\"Smart satsning! Äntligen något som hjälper både plånboken och miljön.\"",
+              "next_Effect_id": "F1.2"
+            },
+            {
+              "id": "forrest_C",
+              "label": "Avvakta statliga satsningar",
+              "cost": 20,
+              
+              "socialSat": 5,
+              "econStab": -15,
+              "workAcc": 20,
+              "polTrust": -10, 
+              "environmentalImpact": -10,
+              "description": "Avvakta statliga satsningar\n\nKort konsekvens: Låg risk nu, men invånarna tycker kommunen tappar initiativ.\n\nBudget: +\nMiljö: –\nInvånare: –\n\nSociala medier-inlägg:\n\"Varför gör kommunen ingenting? Vi halkar efter!\"",
+              "next_Effect_id": "F1.3"
+            }
+          ]
+        },
+        {
+          "id": "Industry",
+          "label": "Industry",
+          "descriptiveText": "Choose an industry alternative!",
+          "subChoices": [
+            {
+              "id": "industry_A",
+              "label": "Small Industry",
+              "cost": 25,
+              
+              "socialSat": 5,
+              "econStab": -15,
+              "workAcc": 20,
+              "polTrust": -10, 
+              "environmentalImpact": -5,
+              "description": "Small turbines. Lorem ipsum..."
+            },
+            {
+              "id": "industry_B",
+              "label": "Offshore Industry Farm",
+              "cost": 70,
+              
+              "socialSat": 5,
+              "econStab": -15,
+              "workAcc": 20,
+              "polTrust": -10, 
+              "environmentalImpact": 15,
+              "description": "Offshore industry. Lorem ipsum..."
+            },
+            {
+              "id": "industry_C",
+              "label": "Industry Tech Research",
+              "cost": 30,
+              
+              "socialSat": 5,
+              "econStab": -15,
+              "workAcc": 20,
+              "polTrust": -10, 
+              "environmentalImpact": 10,
+              "description": "Industry tech R&D. Lorem ipsum..."
+            }
+          ]
+        }
+      ],
+      "Events": [
+  {
+    "eventID": "F1.1",
+    "event_description": "Vindkraftsutbyggnaden går långsammare än väntat. Energibehovet ökar snabbt och kommunen behöver fatta ett nytt beslut.",
+    "next_choices": [
+      { 
+        "id": "F1.1A",
+        "description": "Öka tempot i utbyggnaden genom att hyra in extern byggkapacitet.",
+        "label": "Skala upp entreprenörer",
+        "cost": 25,
+        
+        "socialSat": 5,
+        "econStab": -15,
+        "workAcc": 20,
+        "polTrust": -10,
+        "environmentalImpact": 15
+      },
+      { 
+        "id": "F1.1B",
+        "description": "Fokusera på att modernisera redan befintliga vindkraftverk för snabbare effekt.",
+        "label": "Effektivisera befintliga turbiner",
+        "cost": 5,
+        
+        "socialSat": 5,
+        "econStab": -15,
+        "workAcc": 20,
+        "polTrust": -10,
+        "environmentalImpact": 10
+      }
+    ]
+  },
+
+  {
+    "eventID": "F1.2",
+    "event_description": "Energieffektiviseringsprogrammet gick igenom, men hushållens efterfrågan är fortfarande högre än beräknat.",
+    "next_choices": [
+      { 
+        "id": "F1.2A",
+        "description": "Inför ett bidrag för energieffektiva vitvaror för att ytterligare minska elförbrukningen.",
+        "label": "Subventionera energisnåla produkter",
+        "cost": 15,
+        
+        "socialSat": 5,
+        "econStab": -15, 
+        "workAcc": 20,
+        "polTrust": -10,
+        "environmentalImpact": 10
+      },
+      { 
+        "id": "F1.2B",
+        "description": "Starta en kommunövergripande kampanj om energisparande beteenden.",
+        "label": "Informationskampanj",
+        "cost": 3,
+        
+        "socialSat": 5,
+        "econStab": -15,
+        "workAcc": 20,
+        "polTrust": -10,
+        "environmentalImpact" : 5
+      }
+    ]
+  },
+
+  {
+    "eventID": "F1.3",
+    "event_description": "Kommunen valde att avvakta statliga satsningar, men nu har elpriserna ökat oväntat snabbt.",
+    "next_choices": [
+      { 
+        "id": "F1.3A",
+        "description": "Inför ett kortsiktigt kommunalt stöd för att mildra de högsta kostnadsökningarna.",
+        "label": "Tillfälligt elstöd",
+        "cost": 20,
+        
+        "socialSat": 5,
+        "econStab": -15,
+        "workAcc": 20,
+        "polTrust": -10,
+        "environmentalImpact": 10
+      },
+      { 
+        "id": "F1.3B",
+        "description": "Påbörja ett akut projekt för lokal solcellsutbyggnad trots begränsad budget.",
+        "label": "Akut solcellsinitiativ",
+        "cost": 8,
+        
+        "socialSat": 5,
+        "econStab": -15, 
+        "workAcc": 20,
+        "polTrust": -10 ,
+        "environmentalImpact": 15   
+        
+      }
+    ]
+  }
+]
+
+    }
+  ]
+}
